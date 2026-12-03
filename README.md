@@ -104,6 +104,7 @@ SOFTWARE DEVELOPMENT · AI AUTOMATION · CLOUD SOLUTIONS · SYSTEM INTEGRATION
 ### `07 // CONNECT WITH ME`
 
 Interested in collaborating, building something innovative or exploring technology partnerships?
+Reach out at EMAIL : aldrinewrldsolutions@gmail.com
 
 <div align="center">
 
